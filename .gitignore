@@ -1,0 +1,24 @@
+
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Datasets volumineux
+datasets/
+data/
+
+# Vidéos
+*.avi
+*.mp4
+
+# Exclure les vidéos générées
+outputs/videos/
+
+# Configuration locale
+.env
+
+# IDE
+.vscode/
+.idea/

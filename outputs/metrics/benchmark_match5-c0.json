@@ -1,0 +1,20 @@
+{
+    "video": "match5-c0.avi",
+    "frames_traitees": 117,
+    "benchmark": {
+        "Frame Difference": {
+            "latence_moyenne_ms": 0.06314444460888179,
+            "FPS_moyen": 15836.703415906008
+        },
+        "MOG2": {
+            "latence_moyenne_ms": 2.6066179484781675,
+            "FPS_moyen": 383.63888223337267
+        },
+        "KNN": {
+            "latence_moyenne_ms": 4.964195726238864,
+            "FPS_moyen": 201.44250008112144
+        }
+    },
+    "passages_gauche_droite": 0,
+    "passages_droite_gauche": 1
+}
